@@ -1,0 +1,23 @@
+Sleep_Quality_Predictor/
+│
+├── app.py
+├── predict.py
+├── train_model.py
+├── check_data.py
+├── requirements.txt
+│
+├── dataset/
+│   └── Sleep_health_and_lifestyle_dataset.csv
+│
+├── model/
+│   ├── sleep_model.pkl
+│   └── encoders.pkl
+│
+├── templates/
+│   ├── index.html
+│   └── result.html
+│
+├── static/
+│   └── style.css
+│
+└── README.md
